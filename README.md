@@ -1,4 +1,4 @@
-# 🧠 Emotion Detection using Bidirectional GRU
+# Emotion Detection using Bidirectional GRU
 
 <p align="center">
 
@@ -6,13 +6,13 @@
 
   Built with TensorFlow, Bidirectional GRU, FastAPI and Python.
 
-  [🚀 Live Demo](https://sentiment-analysis-bidirectional-gru.onrender.com/) • [📂 GitHub Repository](https://github.com/deepeshkumar81311/sentiment-analysis-bidirectional-gru)
+  [🚀 Live Demo](https://sentiment-analysis-bidirectional-gru.onrender.com/)
 
 </p>
 
 ---
 
-## 📌 Overview
+##  Overview
 
 This project is an end-to-end **Natural Language Processing (NLP)** application that identifies the underlying emotion expressed in a text sentence using a **Bidirectional Gated Recurrent Unit (BiGRU)** deep learning model.
 
@@ -20,7 +20,7 @@ The application processes user input, performs text preprocessing, converts word
 
 Unlike traditional binary sentiment classification, this application recognizes six different emotional categories and provides a confidence score along with the probability distribution for each category.
 
-## ✨ Features
+## Features
 
 - **Deep Learning Architecture:** Uses a Bidirectional GRU network to capture contextual information from both directions of a text sequence.
 - **Six Emotion Categories:** Classifies text into sadness, joy, love, anger, fear, and surprise.
@@ -31,7 +31,7 @@ Unlike traditional binary sentiment classification, this application recognizes 
 - **REST API:** Integrates the trained model with a FastAPI backend.
 - **Web Interface:** Allows users to enter text and receive emotion predictions.
 
-## 🧠 Model Architecture
+##  Model Architecture
 
 The project uses a **Bidirectional GRU (BiGRU)**, a recurrent neural network architecture designed to process sequential data.
 
@@ -93,7 +93,7 @@ This enables the model to capture contextual relationships from both preceding a
 | Render | Application deployment |
 | Git & GitHub | Version control |
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 sentiment-analysis-bidirectional-gru/
@@ -188,53 +188,7 @@ The interactive API documentation is also available at:
 http://127.0.0.1:8000/docs
 ```
 
-## 🔌 API Endpoints
-
-The application provides the following REST API endpoints.
-
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/` | Serves the web interface |
-| GET | `/health` | Checks server and model status |
-| POST | `/predict` | Predicts the emotion of input text |
-
-### Example Prediction Request
-
-**Endpoint:**
-
-```text
-POST /predict
-```
-
-**Request Body:**
-
-```json
-{
-    "text": "I am feeling very happy today!"
-}
-```
-
-**Response Structure:**
-
-```json
-{
-    "text": "I am feeling very happy today!",
-    "predicted_emotion": "joy",
-    "confidence": 0.95,
-    "all_probabilites": {
-        "sadness": 0.01,
-        "joy": 0.95,
-        "love": 0.02,
-        "anger": 0.005,
-        "fear": 0.005,
-        "surprise": 0.01
-    }
-}
-```
-
-*Note: The numerical values above are illustrative and not measured model outputs.*
-
-## 🚀 Deployment
+##  Deployment
 
 The application is deployed using Render.
 
@@ -243,7 +197,7 @@ https://sentiment-analysis-bidirectional-gru.onrender.com/
 
 The deployment uses FastAPI with Uvicorn to serve the trained deep learning model and provide predictions through the web interface.
 
-## 📚 Key Learnings
+##  Key Learnings
 
 Through this project, I explored and implemented:
 
@@ -257,22 +211,13 @@ Through this project, I explored and implemented:
 
 ## 🔮 Future Improvements
 
-- Experiment with LSTM and Transformer-based architectures.
+- Experiment with LSTM and Transformer-based architectures with using Pytorch.
 - Perform hyperparameter tuning to improve classification performance.
 - Implement model evaluation using precision, recall, F1-score and confusion matrix.
 - Improve text preprocessing and handle more complex linguistic patterns.
 - Explore multilingual emotion classification.
 - Add batch prediction and model monitoring capabilities.
 
-## 👨‍💻 Author
 
-**Deepesh Kumar**
-
-Chemical Engineering Student | Machine Learning & Deep Learning Enthusiast
-
-- GitHub: [@deepeshkumar81311](https://github.com/deepeshkumar81311)
-
----
-
-⭐ If you find this project interesting, consider giving the repository a star!
+If you find this project interesting, consider giving the repository a star!
 
